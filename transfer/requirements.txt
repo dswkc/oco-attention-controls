@@ -1,0 +1,4 @@
+# Python 3.12.16 on Linux. Only the following libraries are needed.
+numpy==2.3.5
+pandas==2.2.3
+ioh==0.4.2

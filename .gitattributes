@@ -1,0 +1,3 @@
+# Byte-identical files across clones for the internal protocol checksums.
+* -text
+*.npz binary

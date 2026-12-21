@@ -1,0 +1,1 @@
+After inspecting the 300-call retuning results, run the missing arm of each comparison at the two validation winners. Reuse 26–30 at both budgets. Change only the coefficient of attraction α. Report every method at both coefficients, paired contrasts with Direct, no model selection by test outcome. This extra experiment is descriptive.
